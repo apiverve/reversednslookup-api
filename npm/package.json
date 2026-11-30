@@ -1,6 +1,6 @@
 {
   "name": "@apiverve/reversednslookup",
-  "version": "1.2.6",
+  "version": "1.2.7",
   "description": "Reverse DNS Lookup resolves IPv4 and IPv6 addresses into their associated hostnames via PTR records. Pass any IP address to check if reverse records exist and receive all matching hostnames.",
   "main": "index.js",
   "types": "index.d.ts",
@@ -41,7 +41,7 @@
     "dotenv": "^16.4.7"
   },
   "dependencies": {
-    "axios": "1.13.2",
+    "axios": "^1.21.1",
     "form-data": "^4.0.1"
   }
 }
